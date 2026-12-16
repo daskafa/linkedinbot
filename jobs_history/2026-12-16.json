@@ -22,5 +22,69 @@
     "description": "",
     "link": "https://tr.linkedin.com/jobs/view/forward-deployed-software-engineer-backend-%E2%80%93-pazaryeri-ve-entegrasyonlar-at-bibuytech-4500336499",
     "found_at": "2026-12-16 07:00:34"
+  },
+  {
+    "title": "Full-Stack Developer (.NET / PHP)",
+    "company": "InterProbe Information Technologies",
+    "location": "Ankara, Türkiye",
+    "description": "Location: Doha, Qatar (on-site) About the role We are looking for an experienced fullstack software developer with a minimum of 2 years of professional experience to support project activities in Doha, Qatar. In addition, the role involves supporting the maintenance and development of a proprietary Big Data platform developed in Java, with a React/Angular-based web interface and a Big Data stack built on technologies such as Apache Kafka, Apache Spark, Redis caching, and the ClickHouse analytical database. What you’ll do Design, build and maintain backend services and REST APIs in .NET or PHP, with SQL Server or MySQL/PostgreSQL as the data layer. Develop frontend features with JavaScript and a modern framework such as React or Angular. Integrate LLM-based services into the application, including streaming responses, and work with image processing libraries. Integrate with legacy systems via SOAP/XML and with third-party external data providers. Support the maintenance and development of the company’s proprietary Big Data platform (Java, Spark, Kafka, ClickHouse). Write unit and integration tests as part of everyday development. Document integration points and key architectural decisions so that others can pick up your work. Take part in code reviews, stand-ups and technical meetings with customers. What we’re looking for 2+ years of professional fullstack experience with .NET or PHP development, including SQL Server on the .NET side and MySQL/PostgreSQL on the PHP side. Strong experience in designing and consuming REST APIs; integration is a core part of the project. Hands-on experience with JavaScript and a modern frontend framework such as React or Angular, in line with the fullstack nature of the role. Experience in AI and LLM integration, including integrating LLM-based services into applications and handling streaming responses. Familiarity with image processing libraries. Solid understanding of authentication and authorization (OAuth, JWT) and common vulnerabilities (OWASP Top 10). A habit of writing unit and integration tests and clear technical documentation, so that new developers can take over the existing work without extensive handover. An eagerness to learn Java and the platform’s big data stack to contribute to the maintenance and development of the company’s Big Data platform. English at C1 level or above, with the ability to communicate technical topics fluently in code reviews, stand-ups, customer meetings, documentation and project coordination. Nice to have Experience with SOAP/XML for legacy systems and with third-party external data provider integrations. Demonstrable curiosity and a strong ability to ramp up on new technologies. Arabic language proficiency.",
+    "link": "https://tr.linkedin.com/jobs/view/full-stack-developer-net-php-at-interprobe-information-technologies-4501157002",
+    "found_at": "2026-12-16 18:44:48"
+  },
+  {
+    "title": "Lead Full Stack Engineer – Architecture & Infrastructure",
+    "company": "Oley.com",
+    "location": "Greater Istanbul",
+    "description": "Oley.com olarakspor bahisleri, at yarışı ve şans oyunları alanındaki dijital ürünlerimizin teknik mimarisine yön verecek, yazılım geliştirmeden altyapı yönetimine kadar uçtanuca deneyim sahibi bir ekip arkadaşı arıyoruz. Aradığımız nitelikler Yazılım geliştirme alanında en az 10 yıl deneyim, Java ve Spring Boot ile ileri düzey backend geliştirme deneyimi, React, Next.js ve TypeScript teknolojilerine hâkimiyet, Mikroservis, dağıtık sistemler ve event-driven architecture deneyimi, PostgreSQL, MongoDB, Redis ve Kafka konusunda ileri düzey bilgi, Linux, Docker ve Kubernetes altyapılarına hâkimiyet, Cloud sistemleri, CI/CD ve Infrastructure as Code deneyimi, Network, DNS, CDN, WAF, Load Balancer ve güvenlik konularında bilgi sahibi olmak, Yüksek trafikli ve gerçek zamanlı sistemlerde deneyim, Performans optimizasyonu, ölçeklenebilirlik ve sistem güvenliği konularında yetkinlik, Yapay zekâ destekli yazılımgeliştirme araçlarını etkin kullanabilmek, Teknik liderlik ve mentorluk becerisi. Sorumluluklar Ürünlerin teknik mimarisine ve teknoloji kararlarına yön vermek, Frontend, backend ve altyapı geliştirme süreçlerinde aktif rol almak, Production ortamındaki kritik sorunları analiz etmek ve çözmek, Sistem performansını, güvenliğini ve sürdürülebilirliğini geliştirmek, Yazılım geliştirme standartlarını oluşturmak, Geliştirme ekibine teknik rehberlik sağlamak. Tercih sebebi Spor bahisleri, at yarışı, şans oyunları, fintech veya yüksek işlem hacminesahip platformlarda deneyim sahibi olmak. Çalışma şekli: İstanbul / Tam zamanlı / Ofis",
+    "link": "https://tr.linkedin.com/jobs/view/lead-full-stack-engineer-%E2%80%93-architecture-infrastructure-at-oley-com-4501601389",
+    "found_at": "2026-12-16 18:44:48"
+  },
+  {
+    "title": "Senior Backend Software Engineer",
+    "company": "Doktar Technologies",
+    "location": "Türkiye",
+    "description": "",
+    "link": "https://tr.linkedin.com/jobs/view/senior-backend-software-engineer-at-doktar-technologies-4501177679",
+    "found_at": "2026-12-16 18:44:48"
+  },
+  {
+    "title": "Senior Frontend Developer – React / Next.js",
+    "company": "Oley.com",
+    "location": "Greater Istanbul",
+    "description": "Oley.com' un web, mobil web ve backoffice uygulamalarını geliştirecek; performans, kullanıcı deneyimi ve modernfrontend mimarileri konusundagüçlü bir ekip arkadaşı arıyoruz. Aradığımız nitelikler Frontend geliştirme alanında en az 5 yıl deneyim, React, Next.js, JavaScript ve TypeScript teknolojilerine ileri düzeyde hâkimiyet, HTML5, CSS3 ve Tailwind CSS deneyimi, Redux Toolkit ve modern state management yaklaşımlarına hâkimiyet, SSR, SSG ve ISR konularında deneyim, REST API ve WebSocket entegrasyonları konusunda yetkinlik, Responsive ve cross-browser geliştirme deneyimi, Component-based architecture ve Design System deneyimi, Core Web Vitals, teknik SEO ve performans optimizasyonu konusunda bilgi, Jest, Playwright veya Cypress gibi test araçlarında deneyim, Figma üzerindentasarımları yüksek doğrulukla uygulayabilmek, Yapay zekâ destekli geliştirme araçlarını etkin kullanabilmek. Sorumluluklar Web, mobil web ve backoffice uygulamalarını geliştirmek, Yoğun ve gerçek zamanlı veri akışlarını performanslı şekilde yönetmek, Yeniden kullanılabilir ve sürdürülebilir bileşenler oluşturmak, Tasarım ve ürün ekipleriyle koordineli çalışmak, Frontend mimarisini ve uygulama performansını sürekli iyileştirmek. Tercih sebebi Spor bahisleri, at yarışı, şans oyunları, canlı skor uygulamaları veya yüksek trafikli dijital ürünlerde deneyim sahibi olmak. Çalışma şekli: İstanbul / Tam zamanlı / Ofis",
+    "link": "https://tr.linkedin.com/jobs/view/senior-frontend-developer-%E2%80%93-react-next-js-at-oley-com-4501195607",
+    "found_at": "2026-12-16 18:44:48"
+  },
+  {
+    "title": "Junior .NET Backend Yazılım Geliştirme Uzmanı",
+    "company": "Kyrex AI",
+    "location": "Istanbul, Istanbul, Türkiye",
+    "description": "",
+    "link": "https://tr.linkedin.com/jobs/view/junior-net-backend-yaz%C4%B1l%C4%B1m-geli%C5%9Ftirme-uzman%C4%B1-at-kyrex-ai-4501174587",
+    "found_at": "2026-12-16 18:44:48"
+  },
+  {
+    "title": "Senior Backend Developer – Java / Spring Boot",
+    "company": "Oley.com",
+    "location": "Greater Istanbul",
+    "description": "Oley.com' un yüksek işlem hacmine sahip, gerçek zamanlı dijital ürünlerinin backend servislerini geliştirecek, güvenilir ve ölçeklenebilir sistemler oluşturabilecekbir ekip arkadaşı arıyoruz. Aradığımız nitelikler Backend geliştirme alanında en az 5 yıl deneyim, Java ve Spring Boot teknolojilerine ileri düzeyde hâkimiyet, Mikroservis ve event-driven architecture deneyimi, PostgreSQL, MongoDB, Redis ve Kafka deneyimi, REST API ve üçüncü parti servis entegrasyonları konusunda yetkinlik, Transaction, concurrency ve idempotency konularında bilgi sahibi olmak, Saga, Outbox ve Circuit Breaker gibi mimari desenlere hâkimiyet, Docker, Kubernetes ve CI/CD süreçlerinde deneyim, Unit test, integration test ve cleancode prensiplerine hâkimiyet, Performans analizi ve production sorunlarını çözme becerisi, Yapay zekâ destekli geliştirme araçlarını etkin kullanabilmek. Sorumluluklar Backend servislerini geliştirmek ve mevcut mimariyi iyileştirmek, Kupon, ödeme, bakiye ve işlem yönetimi servislerini geliştirmek, Üçüncü parti veri, ödeme ve oyun sağlayıcı entegrasyonlarını gerçekleştirmek, Veri tutarlılığı, sistem güvenliği ve performansı sağlamak, Teknik borçların azaltılmasına katkıda bulunmak. Tercih sebebi Spor bahisleri, at yarışı, şans oyunları, ödeme sistemleriveya fintech sektöründe deneyim sahibi olmak. Çalışma şekli: İstanbul / Tam zamanlı / Ofis",
+    "link": "https://tr.linkedin.com/jobs/view/senior-backend-developer-%E2%80%93-java-spring-boot-at-oley-com-4501604272",
+    "found_at": "2026-12-16 18:44:48"
+  },
+  {
+    "title": "Software Engineer(Backend)",
+    "company": "Cypher Games",
+    "location": "Istanbul, Istanbul, Türkiye",
+    "description": "At Cypher Games, you’ll build scalable, reliable backend services for games played by millions. Join a collaborative team that learns and shares, whether your background is in backend or another area. Join a fast-paced team where late finishes are sometimes part of the role. Responsibilities Design, build and maintain scalable backend systems for mobile games; discuss designs with product Use AI tools effectively, understanding, reviewing and verifying their output for clean, testable and maintainable code Work with product, game and art teams, discussing ideas and working through disagreements to create seamless player experiences Monitor and troubleshoot live services for performance, stability and scalability; respond to alerts and participate in backend on-call Contribute ideas for tools, architecture and engineering culture Requirements Approximately 0-3 years of experience; new graduates welcome Comfortable programming in any language Explain how components work together and reason about design trade-offs for maintainable systems Strong problem-solving skills and attention to performance optimisation Eager to learn, share and grow collaboratively Passion for games and building systems that make play possible Nice to Have Familiarity with C# and ASP.NET Core, and real-time communication protocols Experience with MongoDB, Redis, AWS or equivalent technologies Experience with asynchronous programming and high-concurrency scenarios Familiarity with Docker, Terraform or infrastructure as code We may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
+    "link": "https://tr.linkedin.com/jobs/view/software-engineer-backend-at-cypher-games-4503251331",
+    "found_at": "2026-12-16 18:44:48"
+  },
+  {
+    "title": "React Intern (Marketing)",
+    "company": "kedy.ai",
+    "location": "Türkiye",
+    "description": "Marketing, SEO, Content Creation & Software Intern Kedy.AI | Remote (Türkiye) | Internship (Unpaid) About Kedy.AI Kedy.AI is an AI-powered video editing platform, available in the browser and as an Android app, with tools like Automatic Subtitles, Translated Subtitles, AI Shorts and AI Video Summaries. We're a small, fast-moving team. About the role We're looking for an intern who loves video production, ideally with a software background, to help grow Kedy.AI. You'll mix content creation, SEO, marketing and hands-on front-end work. What you'll do • Create short-form video and social content • Write SEO content and track rankings (Analytics, Search Console, SEMrush) • Build and improve landing pages and site features in React/JavaScript • Test new Kedy.AI features on web and Android, and turn them into demos and tutorials • Help grow Android app visibility (Play Store listing, ASO, reviews) • Review video editors on web, iOS and Android What we're looking for • A genuine love of video production and editing • Good understanding of video editors as a consumer, on web, iOS and Android • Software background preferred: React, JavaScript, Git/GitHub • Good written English • Self-motivated and able to work independently Nice to have • Video SEO and app store optimization (ASO) knowledge • Interest in AI, LLMs and prompt engineering What we offer • Fully remote, flexible hours • Real ownership of projects and a portfolio to show employers • Mentorship and hands-on experience with AI video tools • Reference and certificate on completion Note: This is an unpaid internship. To apply, click Apply on LinkedIn and include links to your videos or portfolio, if it exists.",
+    "link": "https://tr.linkedin.com/jobs/view/react-intern-marketing-at-kedy-ai-4503233079",
+    "found_at": "2026-12-16 18:44:48"
   }
 ]
